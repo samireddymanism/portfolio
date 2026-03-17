@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samireddy Mani| Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* HEADER */
+header{
+    background:#020617;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.profile img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid #38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    padding:8px 12px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#38bdf8;
+    color:black;
+}
+
+/* MAIN */
+main{
+    padding:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:20px;
+}
+
+.section{
+    background:#020617;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.section h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #38bdf8;
+    padding:10px;
+    text-align:center;
+}
+
+ul{
+    padding-left:20px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="profile">
+        <img src="img.jpeg" alt="Profile">
+        <div>
+            <h2>Samireddy Mani</h2>
+            <p style="color:#94a3b8;">ECE | Aziznagar | 2025–2029</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <div class="section" id="about">
+        <h2>About Me</h2>
+        <p>I am good at Java and Python, and I have experience of two years in Google.</p>
+    </div>
+
+    <div class="section" id="education">
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Sri Chaitanya Junior College</td>
+                <td>720 / 1000</td>
+            </tr>
+            <tr>
+                <td>10th Class</td>
+                <td>Sri sai Grammar High School</td>
+                <td>7.0 CGPA</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section" id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>Java, Python, C, C++</li>
+            <li>HTML, CSS, JavaScript</li>
+        </ul>
+    </div>
+
+    <div class="section" id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Online Thali Menu Website</li>
+            <li>Student Portfolio Website</li>
+        </ul>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <p>Email: samireddy mani@gmail.com</p>
+        <p>Phone: +91 7569504178</p>
+        <p>Hyderabad, India</p>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Samireddy Mani | Portfolio</p>
+</footer>
+
+</body>
+</html>
